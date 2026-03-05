@@ -1,0 +1,112 @@
+<<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio - Ingeniería en Ciencia de Datos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+      <img src="images/WhatsApp Image 2026-03-04 at 19.40.30.jpeg" alt="Logo Universidad" class="logo">
+
+      <div class="header-text">
+          <h1>Portafolio Profesional</h1>
+          <p>Ingeniería en Ciencias de Datos</p>
+          <p>Universidad Privada del Valle</p>
+      </div>
+  </header>
+
+  <!-- FOTO PEQUEÑA -->
+  <img src="images/WhatsApp Image 2026-03-04 at 19.38.02.jpeg" alt="Foto de perfil" class="perfil-fija">
+
+  <!-- CONTENIDO -->
+  <main class="container">
+
+    <!-- SOBRE MI -->
+    <section class="card">
+        <h2>Sobre mí</h2>
+        <button onclick="toggleSection('sobre')">Mostrar información</button>
+
+        <div id="sobre" class="contenido">
+            <p>
+                Soy estudiante de tercer semestre de Ingeniería en Ciencias de Datos,
+                con enfoque empresarial. Me apasiona transformar datos en decisiones estratégicas.
+            </p>
+            <p>
+                Me considero responsable, creativo, organizado, líder y con pensamiento analítico.
+                Disfruto resolver problemas complejos utilizando herramientas tecnológicas.
+            </p>
+        </div>
+    </section>
+
+    <!-- PERFIL ACADEMICO -->
+    <section class="card">
+        <h2>Perfil Académico</h2>
+        <button onclick="toggleSection('perfil')">Mostrar información</button>
+
+        <div id="perfil" class="contenido">
+            <ul>
+                <li>Universidad Privada del Valle</li>
+                <li>Tercer semestre</li>
+                <li>Fundamentos de programación</li>
+                <li>Estadística aplicada</li>
+                <li>Bases de datos</li>
+                <li>Análisis empresarial</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- OBJETIVO -->
+    <section class="card">
+        <h2>Objetivo Profesional</h2>
+        <button onclick="toggleSection('objetivo')">Mostrar información</button>
+
+        <div id="objetivo" class="contenido">
+            <p>
+                Desarrollarme en el área empresarial como especialista en análisis de datos,
+                optimizando procesos y mejorando la toma de decisiones mediante información estratégica.
+            </p>
+            <p>
+                Aspiro a formar parte de organizaciones innovadoras donde pueda aplicar
+                modelos analíticos para generar impacto real.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="card">
+        <h2>Proyectos</h2>
+        <button onclick="toggleSection('proyectos')">Mostrar proyectos</button>
+
+        <div id="proyectos" class="contenido">
+            <h3>Proyecto 1 - Análisis de Ventas</h3>
+            <p>Identificación de patrones de consumo para mejorar estrategias comerciales.</p>
+
+            <h3>Proyecto 2 - Dashboard Empresarial</h3>
+            <p>Visualización interactiva de datos para apoyar decisiones estratégicas.</p>
+
+            <h3>Proyecto 3 - Optimización de Procesos</h3>
+            <p>Uso de datos históricos para detectar ineficiencias y proponer mejoras.</p>
+        </div>
+    </section>
+
+  </main>
+
+  <footer>
+      <p>© 2026 - Portafolio Personal</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    function toggleSection(id){
+        const element = document.getElementById(id);
+        element.classList.toggle("active");
+    }
+  </script>
+
+</body>
+</html>
